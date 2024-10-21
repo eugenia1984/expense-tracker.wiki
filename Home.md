@@ -12,7 +12,7 @@ You can:
 
 ---
 
-## Technologies:
+## Technologies
 
 - <img width="28" height="28" src="https://img.icons8.com/color/28/html-5--v1.png" alt="html-5--v1"/> HTML5
 
@@ -26,7 +26,7 @@ You can:
 
 ---
 
-## Commands:
+## Commands
 
 - Project Setup
 
